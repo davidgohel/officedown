@@ -10,3 +10,5 @@
 ^LICENSE\.md$
 ^examples$
 ^revdep$
+^tests/testthat/_problems$
+^tests/testthat/testthat-problems\.rds$
